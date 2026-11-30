@@ -6,3 +6,5 @@ projects/*
 /.jekyll-cache
 /Gemfile.lock
 /_site
+/.bundle
+/vendor
